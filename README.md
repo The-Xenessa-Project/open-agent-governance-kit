@@ -63,6 +63,12 @@ Use the same labels for your own rules. A rule you've never watched run is a rul
 
 The kit is drawn from the governed multi-agent system that runs [The Xenessa Project](https://xenessa.ai), a small company where agents on models from several providers work under one written set of rules. The parts of that system that held up in daily use are written here in a form any small organization can adopt.
 
+## Need help putting this in place?
+
+The kit is built so a small team can adopt it on its own, and questions are welcome in [Discussions](../../discussions), where the answers help the next team too.
+
+If you'd rather have hands-on help setting it up for your agents and your people, write to fit@xenessa.ai.
+
 ## Contributing
 
 This is a first public draft. Issues and pull requests are welcome, especially from small organizations that try it and find where it doesn't fit.
